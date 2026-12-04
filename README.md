@@ -21,12 +21,13 @@
 | Файл | Что внутри |
 |---|---|
 | [`CASE_SHIFT_1.0.2_windows.zip`](https://github.com/erasyu/CASE-SHIFT/releases/download/v1.0.2/CASE_SHIFT_1.0.2_windows.zip) | `CASE_SHIFT.exe` + README + WINDOWS_JURY |
-| [`CASE_SHIFT_1.0.2_jury_pack.zip`](https://github.com/erasyu/CASE-SHIFT/releases/download/v1.0.2/CASE_SHIFT_1.0.2_jury_pack.zip) | то же + PDF-презентация + MP4-фильм |
+| [`CASE_SHIFT_1.0.2_jury_pack.zip`](https://github.com/erasyu/CASE-SHIFT/releases/download/v1.0.2/CASE_SHIFT_1.0.2_jury_pack.zip) | то же + **PPTX** + PDF + MP4 |
 
 Распаковать → запустить `CASE_SHIFT.exe`.  
 SmartScreen: «Подробнее» → «Выполнить в любом случае». Драйверы / .NET / интернет **не нужны**.
 
-Презентация и трейлер также лежат в репо: `build/submit/CASE_SHIFT_jury.pdf`, `build/submit/CASE_SHIFT_jury_film.mp4`.
+Презентация для формы: `build/submit/CASE_SHIFT_jury.pptx` (v1.0.2).  
+Запас: `CASE_SHIFT_jury.pdf`, трейлер `CASE_SHIFT_jury_film.mp4`.
 
 ---
 
@@ -112,8 +113,8 @@ docs/             ← GDD, disclosure, blurbs
 
 - [x] Публичный GitHub: исходники + README
 - [x] Windows `.exe` билд (Releases v1.0.2)
-- [x] Презентация PDF / трейлер MP4
-- [ ] itch.io — открытое скачивание `.exe` *(загрузить страницу команды)*
+- [x] Презентация **PPTX** (v1.0.2) + трейлер MP4
+- [ ] itch.io — открытое скачивание `.exe` *(обязательно по слайду сдачи, ШАГ 1)*
 - [ ] Google Form — стоп-код / презентация *(заполняет команда)*
 
 Лицензия кода команды: [MIT](LICENSE). Godot — своя лицензия движка.

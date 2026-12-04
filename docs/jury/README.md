@@ -2,12 +2,15 @@
 
 | Файл | Что |
 |---|---|
-| `build/submit/CASE_SHIFT_jury.pdf` | 6 стр. A4 landscape |
-| `build/submit/CASE_SHIFT_jury_film.mp4` | 70 с, 1920×1080, запись из самой игры, без озвучки |
-| `docs/jury/CASE_SHIFT_jury.html` | исходник PDF (кадры в `img/`) |
-| `video/scripts/trailer.gd` | сценарий записи ролика |
+| `build/submit/CASE_SHIFT_jury.pptx` | **основная сдача жюри** · 6 слайдов · v1.0.2 |
+| `build/submit/CASE_SHIFT_jury.pdf` | запасной A4 landscape (если форма всё ещё принимает PDF) |
+| `build/submit/CASE_SHIFT_jury_film.mp4` | 70 с, 1920×1080, запись из игры |
+| `docs/jury/CASE_SHIFT_jury.html` | исходник (кадры в `img/`) |
+| `tools/make_jury_pptx.py` | пересборка PPTX |
 
-PDF: напечатать HTML через Edge или Chrome (`--headless --print-to-pdf`).
+```powershell
+python tools/make_jury_pptx.py
+```
 
 Ролик:
 
