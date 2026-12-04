@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<title>CASE / SHIFT — для жюри</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: #0e1419;
+    color: #e6e5ce;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 297mm;
+    height: 210mm;
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+    background: #18212b;
+  }
+  .page:last-child { page-break-after: auto; }
+  .bleed {
+    position: absolute; inset: 0;
+    background-size: cover;
+    background-position: center;
+  }
+  .veil {
+    position: absolute; inset: 0;
+    background: linear-gradient(105deg, rgba(14,20,25,.88) 0%, rgba(14,20,25,.55) 48%, rgba(14,20,25,.35) 100%);
+  }
+  .veil-bottom {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(14,20,25,.2) 0%, rgba(14,20,25,.75) 70%, rgba(14,20,25,.92) 100%);
+  }
+  .amber { color: #f0bd80; }
+  .jade { color: #a8cdc4; }
+  .paper { color: #e6e5ce; }
+  .muted { color: #94a8a3; }
+  .alarm { color: #be695a; }
+  .brand {
+    font-size: 64px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: #f0bd80;
+    line-height: 1.05;
+  }
+  .hook {
+    font-size: 28px;
+    font-weight: 500;
+    max-width: 16ch;
+    line-height: 1.25;
+    color: #e6e5ce;
+  }
+  .kicker {
+    font-size: 13px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #a8cdc4;
+    margin-bottom: 18px;
+  }
+  .pad { position: absolute; left: 28mm; top: 24mm; right: 28mm; bottom: 22mm; z-index: 2; }
+  .rule {
+    height: 1px; width: 64px; background: #f0bd80; margin: 22px 0;
+  }
+  .grid2 {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 18mm;
+    height: 100%;
+    align-items: center;
+  }
+  .shot {
+    width: 100%;
+    height: 148mm;
+    object-fit: cover;
+    border: 1px solid rgba(240,189,128,.35);
+  }
+  .shot-sm {
+    width: 100%;
+    height: 62mm;
+    object-fit: cover;
+    border: 1px solid rgba(168,205,196,.28);
+  }
+  .stack { display: grid; gap: 8mm; }
+  .num {
+    font-size: 42px; font-weight: 800; color: #f0bd80; letter-spacing: -0.04em;
+  }
+  .label {
+    font-size: 20px; font-weight: 650; color: #e6e5ce; margin-top: 4px;
+  }
+  .sub {
+    font-size: 14px; color: #94a8a3; margin-top: 6px; max-width: 28ch; line-height: 1.4;
+  }
+  .flow {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8mm;
+    margin-top: 18mm;
+  }
+  .cell {
+    border-top: 2px solid #f0bd80;
+    padding-top: 8mm;
+  }
+  .foot {
+    position: absolute; left: 28mm; right: 28mm; bottom: 14mm;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #6f8580; z-index: 3;
+  }
+  .quote {
+    font-size: 36px; font-weight: 600; line-height: 1.2; max-width: 18ch;
+  }
+  .cta-box {
+    display: inline-block;
+    margin-top: 16mm;
+    padding: 10px 22px;
+    border: 1.5px solid #f0bd80;
+    color: #f0bd80;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .tri {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10mm;
+    margin-top: 14mm;
+  }
+  .card {
+    background: rgba(40,54,65,.55);
+    border: 1px solid rgba(240,189,128,.22);
+    padding: 10mm 8mm;
+    min-height: 78mm;
+  }
+  .card h3 {
+    font-size: 18px; color: #f0bd80; margin-bottom: 6mm; font-weight: 700;
+  }
+  .card p { font-size: 15px; line-height: 1.45; color: #d9d8bf; }
+  .big-line {
+    font-size: 48px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1;
+    max-width: 14ch;
+  }
+  .pics { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 8mm; }
+  .pic img { width: 100%; height: 55mm; object-fit: cover; border: 1px solid rgba(240,189,128,.35); display: block; }
+  .pic div { font-size: 13px; color: #d9d8bf; margin-top: 2.5mm; }
+  .pic b { color: #f0bd80; }
+  .wide { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid rgba(240,189,128,.35); }
+</style>
+</head>
+<body>
+
+<section class="page">
+  <div class="bleed" style="background-image:url('img/title.jpg')"></div>
+  <div class="veil"></div>
+  <div class="pad" style="display:flex;flex-direction:column;justify-content:flex-end;height:calc(210mm - 46mm);">
+    <div class="kicker">Фэнтези-детектив · Dungeon GameJam SU 2026</div>
+    <div class="brand">CASE / SHIFT<br/><span class="paper">Минута 22:11</span></div>
+    <div class="rule"></div>
+    <p class="hook" style="max-width:36ch;">Убийство в архиве. Часы, что возвращают в прошлое.</p>
+  </div>
+  <div class="foot"><span>Презентация для жюри</span><span>01 / 06</span></div>
+</section>
+
+<section class="page">
+  <div class="pad">
+    <div class="grid2" style="grid-template-columns:1fr 1.35fr;">
+      <div>
+        <div class="kicker">Завязка</div>
+        <p class="big-line paper">Машина уже назвала убийцу.</p>
+        <div class="rule"></div>
+        <p class="sub" style="font-size:17px;max-width:30ch;color:#cfcfba;">
+          Вера Санд лежит между стеллажами. CLS-7 винит техника Эллиота: 97 %.
+          Отчёт написан твоими словами, но ты его не писал.
+        </p>
+        <div class="cta-box">Поверить или проверить?</div>
+      </div>
+      <img class="wide" src="img/scene.jpg" alt="Место преступления" />
+    </div>
+  </div>
+  <div class="foot"><span>CASE / SHIFT</span><span>02 / 06</span></div>
+</section>
+
+<section class="page">
+  <div class="pad">
+    <div class="kicker">Четыре темы джема</div>
+    <p class="brand" style="font-size:42px;">Четыре слова. Четыре акта.</p>
+    <div class="flow">
+      <div class="cell"><div class="num">I</div><div class="label">Жертва</div>
+        <div class="sub">Кто она и когда умерла на самом деле</div></div>
+      <div class="cell"><div class="num">II</div><div class="label">Свидетель</div>
+        <div class="sub">Каждый что-то видел и о чём-то молчит</div></div>
+      <div class="cell"><div class="num">III</div><div class="label">Дешифровка</div>
+        <div class="sub">Записка жертвы, ключ к которой надо найти</div></div>
+      <div class="cell"><div class="num">IV</div><div class="label">Алиби</div>
+        <div class="sub">Сломать чужое и проверить своё</div></div>
+    </div>
+    <img src="img/cls.jpg" alt="CLS-7" style="margin-top:12mm;width:150mm;height:62mm;object-fit:cover;border:1px solid rgba(168,205,196,.28);" />
+  </div>
+  <div class="foot"><span>CASE / SHIFT</span><span>03 / 06</span></div>
+</section>
+
+<section class="page">
+  <div class="pad">
+    <div class="kicker">Механики</div>
+    <p class="brand" style="font-size:32px;">Фэнтези одно: часы. Остальное доказывай.</p>
+    <div class="pics">
+      <div class="pic"><img src="img/dial.jpg" alt="Часы" /><div><b>Часы.</b> Координаты с пола и точная минута.</div></div>
+      <div class="pic"><img src="img/past.jpg" alt="Прошлое" /><div><b>Не попадись.</b> Конусы взгляда, мебель закрывает.</div></div>
+      <div class="pic"><img src="img/talk.jpg" alt="Допрос" /><div><b>Допрос уликой.</b> Найди ложную фразу и опровергни.</div></div>
+      <div class="pic"><img src="img/board.jpg" alt="Доска" /><div><b>Доска дела.</b> Пять звеньев должны сойтись разом.</div></div>
+    </div>
+  </div>
+  <div class="foot"><span>CASE / SHIFT</span><span>04 / 06</span></div>
+</section>
+
+<section class="page">
+  <div class="pad">
+    <div class="kicker">Почему это запоминается</div>
+    <p class="brand" style="font-size:36px;">Прошлое отвечает.</p>
+    <div class="tri">
+      <div class="card"><h3>Оставь след тогда</h3>
+        <p>То, что ты подложишь в прошлом, лежит в настоящем и ждёт тебя.</p></div>
+      <div class="card"><h3>Три концовки</h3>
+        <p>Подписать вывод машины, подать дело или решиться на большее. Ранг следователя зависит от ошибок.</p></div>
+      <div class="card"><h3>Кольцо ведёт</h3>
+        <p>Следующий шаг всегда виден. Комната целиком на одном экране.</p></div>
+    </div>
+    <img src="img/cipher.jpg" alt="Дешифровка" style="margin-top:6mm;width:130mm;height:42mm;object-fit:cover;border:1px solid rgba(168,205,196,.28);" />
+  </div>
+  <div class="foot"><span>CASE / SHIFT</span><span>05 / 06</span></div>
+</section>
+
+<section class="page">
+  <div class="bleed" style="background-image:url('img/title.jpg')"></div>
+  <div class="veil-bottom"></div>
+  <div class="pad" style="display:flex;flex-direction:column;justify-content:flex-end;height:calc(210mm - 46mm);">
+    <div class="kicker">Играть</div>
+    <p class="quote amber">Верни одну минуту.</p>
+    <div class="rule"></div>
+    <p class="paper" style="font-size:19px;line-height:1.45;">
+      Windows 10: <span class="jade">CASE_SHIFT_1.0.0_windows.zip</span>, без установки<br/>
+      Браузер: <span class="jade">CASE_SHIFT_web.zip</span><br/>
+      Примерно 15–20 минут · русский язык · офлайн
+    </p>
+    <p class="muted" style="margin-top:6mm;font-size:13px;">WASD ход · E действие · T часы · Tab дело · R назад из прошлого</p>
+  </div>
+  <div class="foot"><span>Спасибо жюри</span><span>06 / 06</span></div>
+</section>
+
+</body>
+</html>

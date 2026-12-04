@@ -1,0 +1,15 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halden · проверка анимации</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:24px;color:#d9d8bf;background:#202a32;font:16px/1.5 monospace}h1{font-size:20px;margin:0 0 16px}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,284px),1fr));gap:16px}article{padding:12px;background:#35434a}h2{font-size:16px;margin:0 0 8px}img{width:100%;image-rendering:pixelated}.dirs{display:flex;justify-content:space-around}i{width:48px;height:64px;background-size:192px 256px;image-rendering:pixelated;animation:turn .85s steps(4) infinite}p{color:#c6d2c8;margin:12px 0 0;font-size:14px}@keyframes turn{to{background-position-x:-192px}}@media(prefers-reduced-motion:reduce){i{animation:none}}
+</style><h1>HALDEN / Ночная смена</h1><main></main>
+<script>
+for(const [id,title] of Object.entries({analyst:'Аналитик',clara:'Клара Орт',elliot:'Эллиот Вейн',owen:'Оуэн Пайк'})){
+  const prefix=`../assets/night/cast/${id}_`, article=document.createElement('article');
+  article.innerHTML=`<h2>${title}</h2><img src="${prefix}portrait.png" alt="Слушает, говорит, закрывается">`;
+  for(const [mode,label] of Object.entries({walk:'Ходьба',idle:'Ожидание',work:'Работа'})){
+    const directions=[0,1,2,3].map(r=>`<i style="background-image:url('${prefix}${mode}.png');background-position-y:-${64*r}px"></i>`).join('');
+    article.insertAdjacentHTML('beforeend',`<p>${label}</p><div class="dirs">${directions}</div>`);
+  } document.querySelector('main').append(article);
+}
+</script></html>

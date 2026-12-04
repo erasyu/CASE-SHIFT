@@ -1,0 +1,27 @@
+﻿JAM / ЖЮРИ — сдача (Windows 10 обязателен)
+==========================================
+
+ГЛАВНОЕ ДЛЯ ФИНАЛА
+  Отправить: CASE_SHIFT_1.0.2_windows.zip
+  Внутри: CASE_SHIFT.exe + README.txt + WINDOWS_JURY.txt
+  Проверить ИМЕННО этот zip: распаковать → двойной клик CASE_SHIFT.exe
+  По возможности — второй ПК с Windows 10
+
+ПЕРЕД ОТПРАВКОЙ
+  1. Распаковать zip в новую папку
+  2. Запустить CASE_SHIFT.exe
+  3. SmartScreen → Подробнее → Выполнить
+  4. Играть → пролог → осмотреть тело → T (часы)
+  5. Не отправлять папку video/ или исходники Godot
+  6. Не отправлять папку old-campaign/
+
+ITCH (если отдельно)
+  HTML:  CASE_SHIFT_web.zip («This file will be played in the browser», 1280×720, Fullscreen)
+  Cover: cover.png
+  Гифка: trailer_1280x720.gif
+  Скриншоты: screen_title.png, screen_wing.png, jury_still_hook.png, jury_still_peak.png
+  Текст: STORE_BLURB_RU.md
+
+ПРЕЗЕНТАЦИЯ (не игровой билд)
+  CASE_SHIFT_jury.pdf
+  CASE_SHIFT_jury_film.mp4

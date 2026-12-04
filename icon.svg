@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#2F4D6E"/>
+  <rect x="24" y="36" width="80" height="56" fill="#C4C8C2" stroke="#1C1F1C" stroke-width="4"/>
+  <rect x="40" y="52" width="48" height="8" fill="#8B2E2E"/>
+  <text x="64" y="100" text-anchor="middle" fill="#E8EFE6" font-family="monospace" font-size="14">CLS-7</text>
+</svg>

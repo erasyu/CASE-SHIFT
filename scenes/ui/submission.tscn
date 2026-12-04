@@ -1,0 +1,5 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://scenes/ui/station_page.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/ui/submission.gd" id="2"]
+[node name="Submission" instance=ExtResource("1")]
+script = ExtResource("2")

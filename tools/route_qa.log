@@ -1,0 +1,29 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+[WING QA] WASD/arrows, Shift, E. Two-way circuits: court > canteen > lift > shift > CLS > archive > interview > gate > court. Use --wing-route-qa with --night-campaign-test for isolated physical navigation checks.
+[RADIO] Открыли служебный коридор: копировальная и шкафчики.
+[INTERACT] UseCourtyard / courtyard
+[INTERACT] UseOwen / owen
+[INTERACT] UseCanteen / canteen
+[INTERACT] UseGate / gate
+[INTERACT] UseElliot / elliot
+[INTERACT] UseInterview / interview
+[INTERACT] UseDecrypt / decrypt
+[INTERACT] UseAlibi / alibi
+[INTERACT] UseCls 7 / cls7
+[INTERACT] UsePhone / phone
+[INTERACT] UseTerminal / terminal
+[INTERACT] UseCopy / copy
+[INTERACT] UseLockers / lockers
+[RADIO] Зуммер перерыва. Оуэн оставляет кружку на подоконнике и идёт к лифту.
+[INTERACT] UseOwen / owen
+[RADIO] Итог ночи: приняли с правкой. Архив и проходная на замке.
+[RADIO] Смена 02. Монтажная вставка отмечена. Архив закрыт до сверки.
+[RADIO] Архив опечатан. Копия журнала — у Мары. Сверка временно в сменном зале.
+[RADIO] Проходная на замке до утра. Обход — через двор.
+[INTERACT] UseCanteen / canteen
+[INTERACT] UseDecrypt2 / decrypt
+[INTERACT] UseAlibi2 / alibi
+[INTERACT] UseGate / gate
+[INTERACT] UseCls 7 / cls7
+[WING QA] directed doors=26; opening, actual station signals, Owen departure, sealed route and alternate desk; issues=[]

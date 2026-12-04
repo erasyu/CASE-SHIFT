@@ -1,0 +1,8 @@
+ERROR: Parent node is busy adding/removing children, `remove_child()` can't be called at this time. Consider using `remove_child.call_deferred(child)` instead.
+   at: (scene/main/node.cpp:1601)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "dest" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://scripts/agent/agent_driver.gd:186)
+ERROR: Failed to load script "res://scripts/agent/agent_driver.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript.cpp:2936)
+SCRIPT ERROR: Invalid call. Nonexistent function 'boot (via call)' in base 'Node'.
+          at: _ready (res://scripts/main.gd:30)

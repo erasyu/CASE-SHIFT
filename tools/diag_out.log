@@ -1,0 +1,281 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+LOAD res://assets/models/shiftfloor.glb -> <PackedScene#-9223372008585165418>
+  meshes=28 children=28
+  Wing B – Shift Floor [Node3D]
+    01 | Linoleum and exposed slab [MeshInstance3D]
+    02 | North wall and rail [MeshInstance3D]
+    03 | East wall and dado [MeshInstance3D]
+    04 | Administrative signage [MeshInstance3D]
+    05 | Analogue wall clock [MeshInstance3D]
+    06 | B12 door and closer [MeshInstance3D]
+    07 | Pinboard and shift circulars [MeshInstance3D]
+    08 | Copier service notice [MeshInstance3D]
+    09 | Shielded fluorescent strip [MeshInstance3D]
+    11 | Desk 1 and divider [MeshInstance3D]
+    12 | CRT keyboard and wired mouse [MeshInstance3D]
+    13 | Paperwork and carrier [MeshInstance3D]
+    14 | Five caster task chair [MeshInstance3D]
+    15 | Desk cable loom [MeshInstance3D]
+    21 | Desk 2 and divider [MeshInstance3D]
+    22 | CRT keyboard and wired mouse [MeshInstance3D]
+    23 | Paperwork and carrier [MeshInstance3D]
+    24 | Five caster task chair [MeshInstance3D]
+    25 | Desk cable loom [MeshInstance3D]
+    16 | Dispatch radio and handset [MeshInstance3D]
+    17 | West-side binders [MeshInstance3D]
+    26 | Ceramic mug [MeshInstance3D]
+    27 | Dead plant [MeshInstance3D]
+    28 | Duty officer handheld [MeshInstance3D]
+    30 | Leaking dispenser and tagged taps [MeshInstance3D]
+    40 | Copier pedestal [MeshInstance3D]
+    41 | Offline laser printer [MeshInstance3D]
+    42 | Wastepaper bin [MeshInstance3D]
+   mesh_node=01 | Linoleum and exposed slab mesh=<ArrayMesh#-9223372009507912343>
+   local_aabb pos=(-4, -0.17, -2.8) size=(8, 0.17, 5.6)
+   mesh_node=02 | North wall and rail mesh=<ArrayMesh#-9223372009474357913>
+   local_aabb pos=(-4.075, 0, -2.92) size=(8.15, 3.145, 0.22)
+   mesh_node=03 | East wall and dado mesh=<ArrayMesh#-9223372009440803483>
+   local_aabb pos=(3.905, 0, -2.9) size=(0.215, 3.145, 5.78)
+   mesh_node=04 | Administrative signage mesh=<ArrayMesh#-9223372009407249053>
+   local_aabb pos=(-3.5365, 0.005, -2.7625) size=(4.513, 2.743, 4.002691)
+   mesh_node=05 | Analogue wall clock mesh=<ArrayMesh#-9223372009373694623>
+   local_aabb pos=(-3.69, 2.2, -2.73) size=(0.52, 0.52, 0.096)
+   mesh_node=06 | B12 door and closer mesh=<ArrayMesh#-9223372009340140193>
+   local_aabb pos=(3.733, 0, -1.325) size=(0.267, 2.31, 1.21)
+   mesh_node=07 | Pinboard and shift circulars mesh=<ArrayMesh#-9223372009306585749>
+   local_aabb pos=(3.8345, 1.31, -2.605) size=(0.1555, 0.78, 1.25)
+   mesh_node=08 | Copier service notice mesh=<ArrayMesh#-9223372009273031315>
+   local_aabb pos=(3.92, 1.38, 1.125) size=(0.072, 0.43, 1.03)
+   mesh_node=09 | Shielded fluorescent strip mesh=<ArrayMesh#-9223372009239476881>
+   local_aabb pos=(1.53, 2.67, -2.764) size=(1.66, 0.135, 0.2415)
+   mesh_node=11 | Desk 1 and divider mesh=<ArrayMesh#-9223372009205922447>
+   local_aabb pos=(-3.63, 0.035, -2.179) size=(2.36, 1.16, 1.027)
+   mesh_node=12 | CRT keyboard and wired mouse mesh=<ArrayMesh#-9223372009172368013>
+   local_aabb pos=(-2.855, 0.797441, -1.985) size=(0.743996, 0.564559, 0.8485)
+   mesh_node=13 | Paperwork and carrier mesh=<ArrayMesh#-9223372009138813579>
+   local_aabb pos=(-1.915879, 0.8, -2.0155) size=(0.528379, 0.238, 0.822467)
+   mesh_node=14 | Five caster task chair mesh=<ArrayMesh#-9223372009105259145>
+   local_aabb pos=(-2.776083, 0.017594, -1.001878) size=(0.733845, 0.942406, 0.736855)
+   mesh_node=15 | Desk cable loom mesh=<ArrayMesh#-9223372009071704711>
+   local_aabb pos=(-2.74728, 0.008441, -2.188532) size=(1.14344, 0.829803, 0.273268)
+   mesh_node=21 | Desk 2 and divider mesh=<ArrayMesh#-9223372009038150277>
+   local_aabb pos=(-0.17, 0.035, -1.929) size=(2.36, 1.16, 1.027)
+   mesh_node=22 | CRT keyboard and wired mouse mesh=<ArrayMesh#-9223372009004595843>
+   local_aabb pos=(0.605, 0.797441, -1.735) size=(0.743996, 0.564559, 0.8485)
+   mesh_node=23 | Paperwork and carrier mesh=<ArrayMesh#-9223372008971041409>
+   local_aabb pos=(1.558089, 0.8, -1.7655) size=(0.514411, 0.238, 0.830899)
+   mesh_node=24 | Five caster task chair mesh=<ArrayMesh#-9223372008937486975>
+   local_aabb pos=(0.65117, 0.017594, -0.748842) size=(0.724971, 0.942406, 0.741943)
+   mesh_node=25 | Desk cable loom mesh=<ArrayMesh#-9223372008903932541>
+   local_aabb pos=(0.71272, 0.008441, -1.938532) size=(1.14344, 0.829803, 0.273268)
+   mesh_node=16 | Dispatch radio and handset mesh=<ArrayMesh#-9223372008870378107>
+   local_aabb pos=(-3.537352, 0.8, -1.697518) size=(0.508821, 0.511791, 0.493664)
+   mesh_node=17 | West-side binders mesh=<ArrayMesh#-9223372008836823673>
+   local_aabb pos=(-3.74, 0.035, -2.65) size=(1.14, 0.991, 0.36)
+   mesh_node=26 | Ceramic mug mesh=<ArrayMesh#-9223372008803269239>
+   local_aabb pos=(0.218, 0.8, -1.212) size=(0.143961, 0.1055, 0.104)
+   mesh_node=27 | Dead plant mesh=<ArrayMesh#-9223372008769714805>
+   local_aabb pos=(1.168485, 0.8, -2.002266) size=(0.56946, 0.811037, 0.579378)
+   mesh_node=28 | Duty officer handheld mesh=<ArrayMesh#-9223372008736160371>
+   local_aabb pos=(1.42802, 0.8, -1.15) size=(0.08298, 0.30053, 0.066)
+   mesh_node=30 | Leaking dispenser and tagged taps mesh=<ArrayMesh#-9223372008702605937>
+   local_aabb pos=(-1.009221, 0.004, -2.445) size=(0.74355, 1.426, 0.744465)
+   mesh_node=40 | Copier pedestal mesh=<ArrayMesh#-9223372008669051503>
+   local_aabb pos=(2.7, 0.028, 1.255) size=(1.18, 0.757, 0.8295)
+   mesh_node=41 | Offline laser printer mesh=<ArrayMesh#-9223372008635497069>
+   local_aabb pos=(2.914, 0.785, 1.374) size=(0.752, 0.461, 0.763546)
+   mesh_node=42 | Wastepaper bin mesh=<ArrayMesh#-9223372008601942635>
+   local_aabb pos=(-3.703, 0.006, -1.090979) size=(0.257979, 0.305, 0.261959)
+  WORLD_AABB pos=(-4.075, -0.17, -2.92) size=(8.195, 3.315, 5.8)
+LOAD res://assets/models/interview2.glb -> <PackedScene#-9223372003786881544>
+  meshes=22 children=23
+  interview2 [Node3D]
+    I2_Floor [MeshInstance3D]
+      StaticBody3D [StaticBody3D]
+        CollisionShape3D [CollisionShape3D]
+    I2_Wall_N [MeshInstance3D]
+      StaticBody3D [StaticBody3D]
+        CollisionShape3D [CollisionShape3D]
+    I2_Wall_E [MeshInstance3D]
+      StaticBody3D [StaticBody3D]
+        CollisionShape3D [CollisionShape3D]
+    I2_Wall_W_N [MeshInstance3D]
+      StaticBody3D [StaticBody3D]
+        CollisionShape3D [CollisionShape3D]
+    I2_Wall_W_S [MeshInstance3D]
+      StaticBody3D [StaticBody3D]
+        CollisionShape3D [CollisionShape3D]
+    I2_Wall_W_Top [MeshInstance3D]
+      StaticBody3D [StaticBody3D]
+        CollisionShape3D [CollisionShape3D]
+    I2_Base_and_cornice [MeshInstance3D]
+    I2_Doorframe [MeshInstance3D]
+    I2_Door [MeshInstance3D]
+      StaticBody3D [StaticBody3D]
+        CollisionShape3D [CollisionShape3D]
+    I2_Sign [MeshInstance3D]
+    I2_Door_LED [MeshInstance3D]
+    I2_Vent [MeshInstance3D]
+    I2_Poster [MeshInstance3D]
+    I2_TableTop [MeshInstance3D]
+      StaticBody3D [StaticBody3D]
+        CollisionShape3D [CollisionShape3D]
+    I2_TableFrame [MeshInstance3D]
+    I2_ChairA [MeshInstance3D]
+      StaticBody3D [StaticBody3D]
+        CollisionShape3D [CollisionShape3D]
+    I2_ChairB [MeshInstance3D]
+      StaticBody3D [StaticBody3D]
+        CollisionShape3D [CollisionShape3D]
+    I2_Timer [MeshInstance3D]
+    I2_TimerLED [MeshInstance3D]
+    I2_Recorder [MeshInstance3D]
+    I2_RecorderLED [MeshInstance3D]
+    I2_Lamp [MeshInstance3D]
+    I2_TaskLight [SpotLight3D]
+   mesh_node=I2_Floor mesh=<ArrayMesh#-9223372004978063944>
+   local_aabb pos=(-2.22, -0.06, -1.82) size=(4.44, 0.12, 3.64)
+   mesh_node=I2_Wall_N mesh=<ArrayMesh#-9223372004910955107>
+   local_aabb pos=(-2.22, -1.35, -0.06) size=(4.44, 2.7, 0.12)
+   mesh_node=I2_Wall_E mesh=<ArrayMesh#-9223372004860623456>
+   local_aabb pos=(-0.06, -1.35, -1.7) size=(0.12, 2.7, 3.4)
+   mesh_node=I2_Wall_W_N mesh=<ArrayMesh#-9223372004810291781>
+   local_aabb pos=(-0.06, -1.35, -0.925) size=(0.12, 2.7, 1.85)
+   mesh_node=I2_Wall_W_S mesh=<ArrayMesh#-9223372004759960130>
+   local_aabb pos=(-0.06, -1.35, -0.285) size=(0.12, 2.7, 0.57)
+   mesh_node=I2_Wall_W_Top mesh=<ArrayMesh#-9223372004709628479>
+   local_aabb pos=(-0.06, -0.288, -0.49) size=(0.12, 0.576, 0.98)
+   mesh_node=I2_Base_and_cornice mesh=<ArrayMesh#-9223372004642519611>
+   local_aabb pos=(-2.101, -0.083, -0.021) size=(4.202, 2.6675, 3.401)
+   mesh_node=I2_Doorframe mesh=<ArrayMesh#-9223372004592187960>
+   local_aabb pos=(-0.114, -1.066, -0.997) size=(0.25, 2.147, 1.03)
+   mesh_node=I2_Door mesh=<ArrayMesh#-9223372004525079092>
+   local_aabb pos=(-0.0285, 0.013, -0.005) size=(0.1535, 2.07, 0.908)
+   mesh_node=I2_Sign mesh=<ArrayMesh#-9223372004457970224>
+   local_aabb pos=(-0.025, -0.084, -0.3875) size=(0.057, 0.168, 0.775)
+   mesh_node=I2_Door_LED mesh=<ArrayMesh#-9223372004407638573>
+   local_aabb pos=(-0.0365, -0.09, -0.052) size=(0.0945, 0.18, 0.104)
+   mesh_node=I2_Vent mesh=<ArrayMesh#-9223372004374084139>
+   local_aabb pos=(-0.275, -0.16, -0.0275) size=(0.55, 0.32, 0.107099)
+   mesh_node=I2_Poster mesh=<ArrayMesh#-9223372004306975271>
+   local_aabb pos=(-0.216, -0.302, -0.0095) size=(0.432, 0.604, 0.02051)
+   mesh_node=I2_TableTop mesh=<ArrayMesh#-9223372004256643620>
+   local_aabb pos=(-0.695, -0.034, -0.58) size=(1.39, 0.0815, 1.16)
+   mesh_node=I2_TableFrame mesh=<ArrayMesh#-9223372004189534752>
+   local_aabb pos=(-0.0355, -0.3755, -0.9955) size=(1.261, 0.7255, 1.031)
+   mesh_node=I2_ChairA mesh=<ArrayMesh#-9223372004139203101>
+   local_aabb pos=(-0.346818, -0.035121, -0.352166) size=(0.693636, 0.962865, 0.696333)
+   mesh_node=I2_ChairB mesh=<ArrayMesh#-9223372004088871450>
+   local_aabb pos=(-0.346818, -0.035121, -0.352166) size=(0.693636, 0.962865, 0.696333)
+   mesh_node=I2_Timer mesh=<ArrayMesh#-9223372004004985365>
+   local_aabb pos=(-0.191, -0.112, -0.1165) size=(0.382, 0.224, 0.256)
+   mesh_node=I2_TimerLED mesh=<ArrayMesh#-9223372003971430931>
+   local_aabb pos=(-0.01825, -0.0583, -0.001) size=(0.2035, 0.0606, 0.002)
+   mesh_node=I2_Recorder mesh=<ArrayMesh#-9223372003904322063>
+   local_aabb pos=(-0.0885, -0.024, -0.136) size=(0.177, 0.064, 0.272)
+   mesh_node=I2_RecorderLED mesh=<ArrayMesh#-9223372003870767629>
+   local_aabb pos=(-0.005, -0.0015, -0.005) size=(0.01, 0.003, 0.01)
+   mesh_node=I2_Lamp mesh=<ArrayMesh#-9223372003803658761>
+   local_aabb pos=(-0.835792, -0.248943, -0.071) size=(0.878156, 0.783943, 0.333921)
+  WORLD_AABB pos=(-2.22, -0.12, -1.82) size=(4.44, 2.82, 3.64)
+LOAD res://assets/models/archive_cls.glb -> <PackedScene#-9223372001471625875>
+  meshes=17 children=17
+  archive_cls [Node3D]
+    01 • Floor _ laid linoleum [MeshInstance3D]
+    03 • North elevation [MeshInstance3D]
+    02 • East elevation [MeshInstance3D]
+    04 • Physical alibi board [MeshInstance3D]
+    05 • Evidence slips _ thumbtacks [MeshInstance3D]
+    06 • Red routing cord [MeshInstance3D]
+    07 • Decryption desk _ drawers [MeshInstance3D]
+    08 • CRT _ vented taper cabinet [MeshInstance3D]
+    09 • Decrypt keyboard _ desk equipment [MeshInstance3D]
+    10 • CAM carrier cage [MeshInstance3D]
+    11 • CAM drawers _ row 1 [MeshInstance3D]
+    11 • CAM drawers _ row 2 [MeshInstance3D]
+    11 • CAM drawers _ row 3 [MeshInstance3D]
+    12 • CLS-7 _ security arch [MeshInstance3D]
+    13 • Reader _ wayfinding [MeshInstance3D]
+    14 • Surveillance dome [MeshInstance3D]
+    15 • Half-height queue partition [MeshInstance3D]
+   mesh_node=01 • Floor _ laid linoleum mesh=<ArrayMesh#-9223372002025273979>
+   local_aabb pos=(-2.74, -0.16, -2.13) size=(5.48, 0.16, 4.32)
+   mesh_node=03 • North elevation mesh=<ArrayMesh#-9223372001991719533>
+   local_aabb pos=(-2.7225, 0, -2.112) size=(5.445, 2.8525, 0.197)
+   mesh_node=02 • East elevation mesh=<ArrayMesh#-9223372001958165103>
+   local_aabb pos=(2.575, 0, -2.1125) size=(0.197, 2.8565, 4.285)
+   mesh_node=04 • Physical alibi board mesh=<ArrayMesh#-9223372001924610673>
+   local_aabb pos=(-2.3, 1.26, -1.9075) size=(3.54, 1.538, 0.1455)
+   mesh_node=05 • Evidence slips _ thumbtacks mesh=<ArrayMesh#-9223372001891056243>
+   local_aabb pos=(-2.0985, 1.4075, -1.756) size=(3.137, 0.86, 0.046)
+   mesh_node=06 • Red routing cord mesh=<ArrayMesh#-9223372001857501813>
+   local_aabb pos=(-1.907, 1.276, -1.7595) size=(2.967, 0.675699, 0.0535)
+   mesh_node=07 • Decryption desk _ drawers mesh=<ArrayMesh#-9223372001823947389>
+   local_aabb pos=(-1.43, 0.002, -1.438) size=(2.16, 0.8505, 0.936)
+   mesh_node=08 • CRT _ vented taper cabinet mesh=<ArrayMesh#-9223372001790392959>
+   local_aabb pos=(-0.836, 0.8505, -1.385) size=(0.772, 0.6725, 0.644)
+   mesh_node=09 • Decrypt keyboard _ desk equipment mesh=<ArrayMesh#-9223372001756838529>
+   local_aabb pos=(-1.2825, 0.854, -1.295911) size=(1.8405, 0.1185, 0.745411)
+   mesh_node=10 • CAM carrier cage mesh=<ArrayMesh#-9223372001723284099>
+   local_aabb pos=(-2.597, 0, -1.325) size=(0.984, 1.147, 0.6485)
+   mesh_node=11 • CAM drawers _ row 1 mesh=<ArrayMesh#-9223372001689729669>
+   local_aabb pos=(-2.5245, 0.118, -1.28) size=(0.839, 0.279, 0.571)
+   mesh_node=11 • CAM drawers _ row 2 mesh=<ArrayMesh#-9223372001656175239>
+   local_aabb pos=(-2.5245, 0.472, -1.28) size=(0.839, 0.279, 0.606)
+   mesh_node=11 • CAM drawers _ row 3 mesh=<ArrayMesh#-9223372001622620809>
+   local_aabb pos=(-2.5245, 0.816, -1.28) size=(0.839, 0.279, 0.571)
+   mesh_node=12 • CLS-7 _ security arch mesh=<ArrayMesh#-9223372001589066379>
+   local_aabb pos=(2.09, 0, -0.725) size=(0.552, 2.604, 1.53)
+   mesh_node=13 • Reader _ wayfinding mesh=<ArrayMesh#-9223372001555511949>
+   local_aabb pos=(2.482, 1.1915, -1.6005) size=(0.132, 0.5485, 2.7465)
+   mesh_node=14 • Surveillance dome mesh=<ArrayMesh#-9223372001521957519>
+   local_aabb pos=(2.272, 2.377, -1.522) size=(0.33, 0.263, 0.274)
+   mesh_node=15 • Half-height queue partition mesh=<ArrayMesh#-9223372001488403089>
+   local_aabb pos=(0.912, 0, 1.645) size=(1.693, 1.0135, 0.15)
+  WORLD_AABB pos=(-2.74, -0.16, -2.13) size=(5.512, 3.0165, 4.32)
+LOAD res://assets/models/elliot_vane.glb -> <PackedScene#-9223372000532101649>
+  meshes=3 children=1
+  elliot_vane2 [Node3D]
+    elliot_vane [Node3D]
+      Skeleton3D [Skeleton3D]
+        Body [MeshInstance3D]
+        Credential [MeshInstance3D]
+        Head [MeshInstance3D]
+   mesh_node=Body mesh=<ArrayMesh#-9223372000599210530>
+   local_aabb pos=(-0.91848, 0, -0.1068) size=(1.83696, 1.651128, 0.264152)
+   mesh_node=Credential mesh=<ArrayMesh#-9223372000565656158>
+   local_aabb pos=(-0.050552, 1.065152, 0.103952) size=(0.101104, 0.105376, 0.011392)
+   mesh_node=Head mesh=<ArrayMesh#-9223372000548878925>
+   local_aabb pos=(-0.107512, 1.48808, -0.107512) size=(0.215024, 0.29192, 0.24564)
+  WORLD_AABB pos=(-0.91848, 0, -0.107512) size=(1.83696, 1.78, 0.264864)
+LOAD res://assets/models/clara_orth.glb -> <PackedScene#-9223371999760349834>
+  meshes=3 children=1
+  clara_orth2 [Node3D]
+    clara_orth [Node3D]
+      Skeleton3D [Skeleton3D]
+        Body [MeshInstance3D]
+        Credential [MeshInstance3D]
+        Head [MeshInstance3D]
+   mesh_node=Body mesh=<ArrayMesh#-9223371999827458684>
+   local_aabb pos=(-0.86688, 0, -0.16128) size=(1.73376, 1.555008, 0.309792)
+   mesh_node=Credential mesh=<ArrayMesh#-9223371999793904264>
+   local_aabb pos=(-0.047712, 1.012032, 0.098112) size=(0.095424, 0.099456, 0.010752)
+   mesh_node=Head mesh=<ArrayMesh#-9223371999777127049>
+   local_aabb pos=(-0.106176, 1.39776, -0.108192) size=(0.212352, 0.28224, 0.23856)
+  WORLD_AABB pos=(-0.86688, 0, -0.16128) size=(1.73376, 1.68, 0.309792)
+LOAD res://assets/models/owen_pike.glb -> <PackedScene#-9223371998988597901>
+  meshes=3 children=1
+  owen_pike2 [Node3D]
+    owen_pike [Node3D]
+      Skeleton3D [Skeleton3D]
+        Body [MeshInstance3D]
+        Credential [MeshInstance3D]
+        Head [MeshInstance3D]
+   mesh_node=Body mesh=<ArrayMesh#-9223371999055706635>
+   local_aabb pos=(-0.919252, 0, -0.10689) size=(1.838504, 1.666768, 0.264374)
+   mesh_node=Credential mesh=<ArrayMesh#-9223371999022152335>
+   local_aabb pos=(-0.059858, 0.95702, 0.104039) size=(0.119717, 0.166748, 0.011402)
+   mesh_node=Head mesh=<ArrayMesh#-9223371999005375118>
+   local_aabb pos=(-0.107602, 1.489331, -0.107602) size=(0.215205, 0.320669, 0.245846)
+  WORLD_AABB pos=(-0.919252, 0, -0.107602) size=(1.838504, 1.81, 0.265087)
